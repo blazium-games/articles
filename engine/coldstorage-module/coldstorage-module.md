@@ -31,8 +31,11 @@ It also checks how the provider behaves offline, without a ColdStorage server, s
 Run it with `--editor`, because the classes only exist in the editor:
 
 ```bash
-blazium --headless --editor --path coldstorage_module_tests -s run_tests.gd
+blazium-cli install 0.9.83
+"$(blazium-cli editors path 0.9.83)" --headless --editor --path coldstorage_module_tests -s run_tests.gd
 ```
+
+[`blazium-cli`](https://blazium.app/download/cli) downloads the editor version you name and prints its path, so the run uses the same build as the recording below.
 
 ## See it run
 
