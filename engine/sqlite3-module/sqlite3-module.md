@@ -72,6 +72,12 @@ in headless automation with the same database behavior.
 The node and resource layers make common workflows approachable, while `SQLiteAccess` remains available
 when a project needs advanced control.
 
+## See it run
+
+![SQLite tests running on Blazium 0.9.83](assets/sqlite3-tests.gif)
+
+The [sqlite3_module_tests](https://github.com/blazium-games/sqlite3_module_tests) project runs 56 Autowork tests with 179 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-sqlite3-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest nightly of Blazium](https://blazium.app/download) and

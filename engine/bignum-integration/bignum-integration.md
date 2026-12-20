@@ -47,6 +47,12 @@ BlaziumBigNum opens up design options for systems that rely on large-scale progr
 
 Whether you're building a minimalist idle game or a deep simulation, BlaziumBigNum provides the mathematical foundation to support it.
 
+## See it run
+
+![BigNum tests running on Blazium 0.9.83](assets/clickertools-tests.gif)
+
+The [clickertools_module_tests](https://github.com/blazium-games/clickertools_module_tests) project runs 17 Autowork tests with 44 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-clickertools-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 BlaziumBigNum is available as part of the ClickerTools module in the Blazium repository.

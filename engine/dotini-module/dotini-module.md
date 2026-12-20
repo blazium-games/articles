@@ -46,6 +46,12 @@ DotINI fits anywhere you need structured configuration:
 
 INI files are easy to read, edit, and version-control. That makes DotINI practical for both developers and designers.
 
+## See it run
+
+![INI files tests running on Blazium 0.9.83](assets/dotini-tests.gif)
+
+The [dotini_module_tests](https://github.com/blazium-games/dotini_module_tests) project runs 35 Autowork tests with 101 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-dotini-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest nightly of Blazium](https://blazium.app/download) and

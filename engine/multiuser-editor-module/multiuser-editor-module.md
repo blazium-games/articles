@@ -48,6 +48,12 @@ Pair programming and distributed teams get a first-class workflow inside the edi
 - Prototype multiplayer game logic with synchronized script changes.
 - Integrate with Autowork for distributed test runs across connected peers.
 
+## See it run
+
+![Multi-user editor tests running on Blazium 0.9.83](assets/multiuser-editor-tests.gif)
+
+The [multiuser_editor_module_tests](https://github.com/blazium-games/multiuser_editor_module_tests) project runs 19 Autowork tests with 359 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-multiuser-editor-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is available in the [latest nightly of Blazium](https://blazium.app/download).

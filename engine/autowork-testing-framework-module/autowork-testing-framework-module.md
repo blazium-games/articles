@@ -57,6 +57,12 @@ Autowork makes it practical to maintain high code quality in game development:
 It works well for solo developers, indie teams, and larger studios who want automated testing
 without leaving the Blazium ecosystem.
 
+## See it run
+
+![Autowork tests running on Blazium 0.9.83](assets/autowork-tests.gif)
+
+The [autowork_module_tests](https://github.com/blazium-games/autowork_module_tests) project runs 49 Autowork tests with 118 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-autowork-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest nightly of Blazium](https://blazium.app/download) and

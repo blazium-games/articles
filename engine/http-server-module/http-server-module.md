@@ -64,6 +64,12 @@ connected web clients or companion apps.
 
 Because it runs natively and supports headless mode, it's also excellent for dedicated game servers or CI/CD pipelines.
 
+## See it run
+
+![HTTP Server tests running on Blazium 0.9.83](assets/httpserver-tests.gif)
+
+The [httpserver_module_tests](https://github.com/blazium-games/httpserver_module_tests) project runs 6 Autowork tests with 27 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-httpserver-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest release of Blazium](https://blazium.app/download) and

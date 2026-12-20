@@ -57,6 +57,12 @@ servers with minimal latency.
 The module shines in scenarios where you want reliable, event-driven communication without the complexity of
 managing raw connections yourself.
 
+## See it run
+
+![Socket.IO Client tests running on Blazium 0.9.83](assets/socketio-tests.gif)
+
+The [socketio_module_tests](https://github.com/blazium-games/socketio_module_tests) project runs 7 Autowork tests with 34 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-socketio-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest release of Blazium](https://blazium.app/download) and

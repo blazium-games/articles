@@ -49,6 +49,12 @@ Level design stays in a dedicated tool while runtime stays in the engine:
 - Validate map parsing with the Autowork test suite covering simple, infinite, and margin maps.
 - Prototype level editors that read and write Tiled-compatible data.
 
+## See it run
+
+![Tiled Importer tests running on Blazium 0.9.83](assets/tiled-importer-tests.gif)
+
+The [tiled_importer_module_tests](https://github.com/blazium-games/tiled_importer_module_tests) project runs 9 Autowork tests with 696 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-tiled-importer-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is available in the [latest nightly of Blazium](https://blazium.app/download) and
