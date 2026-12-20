@@ -57,6 +57,12 @@ player lists, or performance metrics via RCON.
 
 Combined with other Blazium networking modules, it enables rich hybrid admin and monitoring solutions.
 
+## See it run
+
+![RCON tests running on Blazium 0.9.83](assets/rcon-tests.gif)
+
+The [rcon_module_tests](https://github.com/blazium-games/rcon_module_tests) project runs 8 Autowork tests with 21 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-rcon-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest release of Blazium](https://blazium.app/download) and

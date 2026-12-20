@@ -84,3 +84,9 @@ This, plus a modification to the
 [docker-webbuild-template](https://github.com/blazium-engine/docker-webbuild-template)
 to serve the compressed WASM when possible, will allow developers to easily deploy their
 games for Youtube Playable.
+
+## See it run
+
+![Social exports tests running on Blazium 0.9.83](assets/socialexports-tests.gif)
+
+The [socialexports_module_tests](https://github.com/blazium-games/socialexports_module_tests) project runs 27 Autowork tests with 367 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-socialexports-walkthrough.mp4) shows the test code it runs.

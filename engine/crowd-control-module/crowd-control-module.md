@@ -60,6 +60,12 @@ It builds on the existing official Crowd Control developer tools and SDK pattern
 (already available for Godot and other engines), but as a native Blazium module it offers better performance,
 deeper engine integration, and no need for external GDExtension plugins.
 
+## See it run
+
+![Crowd Control tests running on Blazium 0.9.83](assets/crowdcontrol-tests.gif)
+
+The [crowdcontrol_module_tests](https://github.com/blazium-games/crowdcontrol_module_tests) project runs 18 Autowork tests with 19 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-crowdcontrol-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest release of Blazium](https://blazium.app/download) and

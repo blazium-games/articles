@@ -43,6 +43,12 @@ CSV shows up everywhere in game dev. DotCSV keeps the workflow inside the engine
 
 From indie prototypes to larger systems, DotCSV keeps data workflows readable and straightforward.
 
+## See it run
+
+![CSV tests running on Blazium 0.9.83](assets/dotcsv-tests.gif)
+
+The [dotcsv_module_tests](https://github.com/blazium-games/dotcsv_module_tests) project runs 41 Autowork tests with 293 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-dotcsv-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest nightly of Blazium](https://blazium.app/download) and

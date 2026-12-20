@@ -61,6 +61,12 @@ languages or engines) without fighting high-level abstractions.
 
 The implementation remains lightweight, performant, and works in both editor and exported builds (including headless mode).
 
+## See it run
+
+![ENet Server tests running on Blazium 0.9.83](assets/enetserver-tests.gif)
+
+The [enetserver_module_tests](https://github.com/blazium-games/enetserver_module_tests) project runs 18 Autowork tests with 58 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-enetserver-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest release of Blazium](https://blazium.app/download) and

@@ -71,6 +71,12 @@ simple and add complexity gradually.
 A small prototype can use fixed preconditions and effects, while a larger project can compute costs, validity,
 and action preparation dynamically from gameplay data.
 
+## See it run
+
+![GOAP tests running on Blazium 0.9.83](assets/goap-tests.gif)
+
+The [goap_module_tests](https://github.com/blazium-games/goap_module_tests) project runs 12 Autowork tests with 37 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-goap-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 The module is already available in the [latest nightly of Blazium](https://blazium.app/download) and

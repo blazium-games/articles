@@ -69,6 +69,12 @@ engine networking and backend-facing features.
 Applications can keep remote JWKS fetching, account policy, or secret storage in their own service layer
 while JWTTool handles the token mechanics inside the engine.
 
+## See it run
+
+![JWT tests running on Blazium 0.9.83](assets/jwttool-tests.gif)
+
+The [jwttool_module_tests](https://github.com/blazium-games/jwttool_module_tests) project runs 19 Autowork tests with 104 checks. On the released Blazium 0.9.83 editor for Windows, none of them fail. The [full walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-jwttool-walkthrough.mp4) shows the test code it runs.
+
 ## Documentation & Next Steps
 
 ![](assets/granting_access.gif)
