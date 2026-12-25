@@ -51,7 +51,7 @@ decision to simplify our automated publishing process as well as to ensure auto
 updates are always stable. Also, Digital store versions do not include the
 editor with C# support, except for Itch.io.
 
-We also have the [web editor](https://editor.blazium.app) that is live on our website.
+The web editor from this release is not available at the moment.
 
 Everything is deployed by our [CI/CD](https://github.com/blazium-engine/ci_cd).
 
