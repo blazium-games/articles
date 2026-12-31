@@ -1,0 +1,23 @@
+Blazium Engine 2026 Year in Review
+
+Eight islands, one courier and a change in the weather. Follow Beacon Run from First Light to Free Harbor as we look back at our work on 4.3, the move to 4.8 and the December 24 defork.
+
+Play the game, download the project or get the Windows build
+https://blazium.app/news/2026-year-in-review
+
+Start your own version from the public project
+https://github.com/blazium-games/template_3d_beacon_run
+
+00:00  Beacon Run
+00:05  First Light and the harbor radio
+00:14  Copper Mill and large numbers
+00:23  Pilot Village and a change in the weather
+00:34  Testing both routes in Autowork
+00:41  Signal Peak and Remote Control
+00:50  Moving our modules to 4.8
+01:00  Editing two scenes with Studio Split
+01:08  Port Relay, Steam Workshop and exports
+01:17  Starwatch and AI Context
+01:26  December 24, 2026 and the defork
+01:36  Choosing a Blazium release
+01:42  Play Beacon Run

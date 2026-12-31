@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beacon Run • Blazium Engine 2026</title>
+<style>
+*{box-sizing:border-box}body{background:#051a30;color:#fbfaf4;font:600 18px/1.5 system-ui;overflow:hidden;margin:0}
+canvas{display:block;outline:none;width:100vw;height:100vh;touch-action:none}
+#load{position:fixed;inset:0;display:grid;place-content:center;text-align:center;padding:5vw;background:#051a30}
+#load[hidden]{display:none}progress{margin:1em auto;accent-color:#8effd2;width:min(280px,80vw)}a{color:#8effd2}
+</style></head>
+<body><canvas id="canvas" tabindex="0" aria-label="Beacon Run. Press 1 to 8 for islands, E for an action, Space for autoplay."></canvas>
+<div id="load" role="status"><span>Opening Beacon Run…</span><progress></progress></div>
+<script>
+/* A file URL cannot fetch its sibling WebAssembly and game pack in most browsers.
+   Serve the two resources from this document, keeping the original engine loader. */
+const data = __RESOURCES__;
+const fetchBase = window.fetch.bind(window);
+window.fetch = async function(input,options) {
+ const name = new URL(input.url || input,location.href).pathname.split('/').pop();
+ if(!Object.hasOwn(data,name)) return fetchBase(input,options);
+ const encoded = atob(data[name]), bytes = new Uint8Array(encoded.length);
+ for(let i=0;i<bytes.length;++i) bytes[i]=encoded.charCodeAt(i);
+ return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')),
+   {headers:{'Content-Type': name.endsWith('wasm')?'application/wasm':'application/octet-stream'}});
+};
+</script>
+<script>__ENGINE__</script>
+<script>
+const cfg=__CONFIG__;
+const statusBox=document.querySelector('#load'), bar=statusBox.querySelector('progress');
+const canvas=document.querySelector('canvas');
+cfg.canvas=canvas;
+cfg.args=['--audio-driver','Dummy','--'];
+if(location.search.includes('auto')) cfg.args.push('--autoplay');
+const fail = error=>{
+ console.error(String(error));
+ statusBox.hidden=false;
+ statusBox.innerHTML='This tour needs WebGL 2 and a browser that can open compressed files.<br>Try a recent Chrome, Edge or Firefox, or use the Windows build.';
+};
+try{
+ const missing=Engine.getMissingFeatures({threads:false});
+ if(missing.length) throw Error(missing.join(' '));
+ const game=new Engine(cfg);
+ game.startGame({onProgress:(value,total)=>{if(total){bar.max=total;bar.value=value}}})
+ .then(()=>{statusBox.hidden=true;canvas.focus()}).catch(fail);
+}catch(error){fail(error)}
+window.addEventListener('keydown',e=>{if(e.key==='Escape' && window.parent!==window)parent.postMessage('close-beacon','*')},true);
+</script>
+</body></html>

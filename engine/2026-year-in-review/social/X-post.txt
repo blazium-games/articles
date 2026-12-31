@@ -1,0 +1,7 @@
+Open island.gd in Beacon Run and search for 20261224.
+
+That’s the day we deforked Blazium Engine. It’s also the number that shapes the first island.
+
+Play our 2026 year in review, from 4.3 to 4.8. Source and Windows build included.
+
+https://blazium.app/news/2026-year-in-review

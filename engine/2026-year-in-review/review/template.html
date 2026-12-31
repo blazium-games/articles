@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blazium Engine • 2026 Year in Review</title>
+<meta name="description" content="A year in eight islands. Explore Beacon Run, the shift to Blazium 4.8 and our first days as an independent repository.">
+<meta name="theme-color" content="#061b2e">
+<link rel="icon" href="assets/blazium.svg">
+<link rel="stylesheet" href="assets/review.css">
+<script src="assets/review.js" defer></script>
+</head>
+<body id="home">
+<a href="#story" class="skip">Skip to the article</a>
+<header class="mast">
+<div class="head limit"><a class="brand" href="#home"><img src="assets/blazium.svg" width="40" height="40" alt=""> Blazium Engine</a>
+<div class="top-right"><time datetime="2026-12-31">December 31, 2026</time><a href="#downloads">Downloads ↓</a></div></div>
+</header>
+<section class="hero" aria-labelledby="main-title">
+<div class="sea"></div>
+<div class="limit words">
+<h1 id="main-title"><span>2026</span>Year in Review</h1>
+<p>How we built on 4.3, moved to 4.8 and gave Blazium a repository of its own.</p>
+<div class="actions">
+<button class="button primary" data-tour="play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5h8a5 5 0 0 1 5 4l1.2 6a2.5 2.5 0 0 1-4.3 2.2L15.5 15h-7l-2.4 2.7a2.5 2.5 0 0 1-4.3-2.2l1.2-6a5 5 0 0 1 5-4Z M6 10.5h4m-2-2v4m7-1h.1m2.4-2.5h.1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></svg>Play Beacon Run</button>
+<button class="button secondary" data-tour="auto"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1L15 8 3 15Z" fill="currentColor"/></svg>Autoplay <span>1:12</span></button>
+</div>
+</div>
+</section>
+<nav aria-label="Article sections">
+<div class="limit toc">__NAV__</div>
+<div id="read"></div>
+</nav>
+<main id="story">
+<article>
+<div class="byline">Blazium Engine Team <b>•</b> __READ__ min read</div>
+__BODY__
+</article>
+<section id="downloads" class="wide">
+<div><div class="cap">2026 End of Year Project</div>
+<h2>Beacon Run</h2>
+<p>Play offline or take the islands apart in Blazium 0.9.198. Extract the ZIP before opening the game or project.</p>
+<button class="button primary" data-tour="play">Play in browser <span aria-hidden="true">↗</span></button>
+</div>
+<div class="links">
+<a download href="Beacon-Run-Windows.zip">Windows x64 <span>__WIN__ MB ↓</span></a>
+<a download href="Beacon-Run-source.zip">Project source <span>__SRC__ MB ↓</span></a>
+<a download href="Blazium-2026-article.zip">Article &amp; screenshots <span>__MD__ MB ↓</span></a>
+<a href="play.html" target="_blank" rel="noopener">Open game in a new tab <span>↗</span></a>
+</div>
+</section>
+</main>
+<footer class="limit"><a class="brand" href="#home"><img width="32" height="32" src="assets/blazium.svg" alt="">Blazium Engine</a>
+<a href="licenses/NOTICE.txt">Credits &amp; licenses</a><a href="#home">Back to top ↑</a></footer>
+
+<dialog id="viewer" aria-label="Beacon Run player">
+<div class="bar"><strong>Beacon Run</strong><span class="guide">1–8 &nbsp; Islands &nbsp; · &nbsp; E &nbsp; Action &nbsp; · &nbsp; Space &nbsp; Pause / play</span>
+<button id="fullscreen">Full screen</button><button class="exit" autofocus>Close ×</button></div>
+<div id="frame"></div>
+<div class="rotate">Turn your device sideways for a larger view. Tap an island to light its beacon, or choose Field notes to pause and read.</div>
+</dialog>
+<dialog id="light" aria-label="Screenshot viewer">
+<div class="bar"><button id="prev" aria-label="Previous screenshot">←</button>
+<span id="number"></span><button id="next" aria-label="Next screenshot">→</button>
+<button id="cycle">Slideshow</button><button class="exit" autofocus>Close ×</button></div>
+<img id="large" alt=""><p id="legend" aria-live="polite"></p>
+</dialog>
+</body></html>

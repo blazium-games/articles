@@ -1,0 +1,71 @@
+2026 was the year we deforked Blazium Engine
+
+In December we had to teach Blazium’s crash reporter that a game log is allowed to contain the word “game.”
+
+On one server the home directory was /srv/game. We wanted to keep private paths out of reports. Our filter saw “game,” decided it was somebody’s name and very thoroughly protected their privacy.
+
+We fixed it so the path stays private and you can read the sentence again. In the same batch of fixes we taught two copies of a game to check twice before one declares the other dead. Apparently a little over 50 seconds of standing still was enough to arouse suspicion.
+
+That change went in on December 27. Go back just three days and you’ll find the date that’s now tucked away in our year-end game.
+
+December 24, 2026
+
+That’s the day blazium-games/blazium left Godot’s fork network on GitHub and became an independent repository.
+
+We started as a Godot fork in October 2024. We kept the commit history. If you’re digging through the engine trying to understand a decision somebody made before Blazium existed, you can still find your way back to it.
+
+We changed the wording on both branches to “built on Godot.” We owe a lot to the people who wrote the code we started with. Thank you.
+
+Why there were still two editors in December
+
+For most of the year, if you wanted to see what we were working on, you went to blazium-dev. That was our 4.3 branch. It’s where we built our test runner, brought Steam support into the engine and made it possible for teammates to edit a scene together.
+
+On September 12 and 13 we started bringing our modules over to blazium_4.8. By October we’d picked 4.8 for Hub and our work on editor automation.
+
+In October we also called 0.6.927 our final 4.3 release.
+
+A month later we added a PlayStation 2 exporter to 4.3. On December 19 we published 0.6.1001 for 4.3 and 0.9.83 for 4.8 on the same day. If you were following along from a 4.3 project, that October headline aged pretty quickly.
+
+The 4.8 in the name tells you which engine base you’re using. The 0.9.x number tells you which Blazium release to grab. For a new project today, we’d pick 0.9.198. That’s the build we used for Beacon Run.
+
+Eight islands, one very productive windmill
+
+Beacon Run is our playable 2026 year in review. You can let it play through in 72 seconds, or take over and visit the islands in any order.
+
+Play it here. The source and Windows build are on the same page.
+
+https://blazium.app/news/2026-year-in-review
+
+If you only have a minute, go to Pilot Village on island three. Plan a delivery. Now make it rain.
+
+The courier’s plan changes from “Sail then Dock” to “Walk.” We gave our planner a goal, three possible actions and a price for each. Then we let the weather change one price.
+
+We tried making the road cheaper on sunny days too, then ran our tests. Nineteen checks passed and one failed. Autowork told us exactly which delivery had changed.
+
+At Copper Mill we wanted a number big enough to show why we added large-number arithmetic for incremental games. The first turn of the windmill generates 2.5 × 10³³⁰ units of power. The houses on that island should be fine for a while.
+
+Fitting a game inside an article
+
+The thing about making an article playable is that some people are still trying to read it.
+
+On the website, it’s easy to scroll right past the game while you’re reading. Come back a minute later and you’d have missed nearly the whole trip. So the tour waits for the game to come into view, pauses when you scroll away and picks up where you left it. If you prefer reduced motion, it waits for you to press Play.
+
+Hub has its own news reader. It understands text, images and links, so we use the same article to give you a link to play in the browser. In an early preview in Hub, we found ourselves looking at a screenshot of an entire editor squeezed into 200 pixels.
+
+We’d asked the reading pane how wide it was before it was even visible. In a window 1,100 pixels wide, the answer came back as 11. The only reason we got 200 was that we’d set it as the minimum.
+
+We measured the visible column instead. The same screenshot got 1,076 pixels. Much easier on the eyes.
+
+One last thing to look for
+
+Open island.gd in the project and search for 20261224.
+
+That’s the starting seed for the island generator. The date we became an independent repository decides where the first rocks and trees go.
+
+Here’s the project. You can also find Beacon Run in the 3D templates in Blazium Hub.
+
+https://github.com/blazium-games/template_3d_beacon_run
+
+If you tried an early build, sent us a way to reproduce a bug or showed somebody how to get their first scene running, thank you. And if you’re opening Blazium for the first time today, welcome.
+
+We left you a whole archipelago to take apart.

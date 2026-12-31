@@ -1,0 +1,66 @@
+Blazium Engine • Year in Review
+
+The article, editor screenshots and Beacon Run source live next to this
+directory. This folder builds the portable HTML edition. The editor and
+runtime captures are original PNGs from Blazium 0.9.198. Replace the PNGs
+in assets and review/scenes if you update the visuals.
+
+Requirements
+- Blazium Engine v0.9.198 with matching Windows and Web export templates.
+- Python 3.10 or newer, Python-Markdown 3.10 and Git.
+- A Blazium Engine checkout containing tag v0.9.198 for the license files.
+
+From the 2026-year-in-review directory, use an empty staging directory
+outside the article tree. The expected paths are shown below. Adapt the
+editor and output paths to your workstation. In PowerShell, use the full
+path to the console editor executable.
+
+$editor = 'C:\Blazium\BlaziumEditor_v0.9.198_windows.64bit.console.exe'
+$staging = 'C:\Builds\BeaconRun'
+$checkout = 'C:\src\blazium'
+$destination = 'C:\Builds\Blazium-2026'
+New-Item -ItemType Directory -Path "$staging/web","$staging/windows" -Force
+& $editor --headless --path ./beacon-run --import
+& $editor --headless --path ./beacon-run --export-release Web "$staging/web/index.html"
+& $editor --headless --path ./beacon-run --export-release Windows "$staging/windows/Beacon Run.exe"
+python ./review/build.py "$staging" "$checkout" "$destination"
+
+Use a dedicated, clean destination. The build includes its contents in the
+sibling ZIP file. Open index.html locally to test. The game loads on demand
+in a separate frame and requires WebGL 2. The gallery is ordinary HTML and
+JavaScript. The local player embeds its own compressed WebAssembly and game
+pack. It disables audio because the project is silent.
+
+For article edits only, add --refresh to the Python command. It rebuilds
+the page, article download and distribution ZIP with the existing game,
+source and Windows downloads. Run a full build if the game has changed.
+
+The article is enabled in the articles repository. Its normal publishing
+workflow sends metadata, RSS, Markdown, BBCode and the referenced images to
+the CDN. Run scripts/stage-beacon-run.mjs in the blazium.app repository
+to stage the Web export, player assets and matching downloads on the site.
+The game link and both downloads stay in the same Markdown paragraph for
+Hub. The site replaces that paragraph with the inline player.
+
+The standalone Hub project lives at
+https://github.com/blazium-games/template_3d_beacon_run
+The beacon-run directory here is the game snapshot for the 2026 review.
+
+Social video
+production/film.gd drives all eight islands at 30 fps. Set SHOTS to an
+absolute work directory. Copy assets/results.png there as editor-results.png
+and assets/studio-split.png as editor-split.png. The script uses those two
+real editor windows during the relevant chapters. For example, with the
+same editor and staging paths as above, run
+
+$env:SHOTS = $staging
+$env:FORMAT = 'landscape'
+$env:PROOF = '1'
+& $editor --path ./beacon-run --resolution 320x180 --disable-vsync --fixed-fps 30 --script "$PWD/review/production/film.gd"
+
+Set FORMAT to portrait for the vertical composition. PROOF=1 produces PNG
+samples. PROOF=0 writes 3,240 raw RGB24 frames, about 20 GB per edition.
+The landscape canvas is 1920x1080 and portrait is 1080x1920. Encode at
+30 fps in H.264 with yuv420p, a 108-second instrumental track and AAC audio.
+To package the posts and images, put both finished MP4s in a dedicated
+output directory and pass that path to python review/production/press.py.

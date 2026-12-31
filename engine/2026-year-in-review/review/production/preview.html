@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__ · Blazium Engine</title>
+<link rel="icon" href="images/blazium.svg">
+<style>
+@font-face{font-family:Inter;src:url("type/Inter.ttf")}
+@font-face{font-family:Inter;font-weight:600 900;src:url("type/Inter-SemiBold.ttf")}
+*{box-sizing:border-box}
+body{margin:0;color:#183248;background:#fcfdfc;font:clamp(17px,1.5vw,19px)/1.72 Inter,system-ui,sans-serif}
+header{color:white;background:#071d30}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1260px;margin:auto;padding:18px 5%;font-size:15px}
+.top strong{display:flex;align-items:center;gap:10px}
+.top a{color:#9ef5d5;font-size:14px}
+.mast{margin:auto;position:relative;max-width:1360px;isolation:isolate;display:flex;align-items:center;min-height:clamp(320px,34vw,480px);overflow:hidden}
+.mast>img{position:absolute;right:0;z-index:-2;width:76%;height:100%;object-fit:cover;object-position:65% 44%}
+.mast:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071d30 24%,#071d30e8 36%,transparent 67%,transparent 95%,#071d30)}
+h1,h2{text-wrap:balance;font-weight:650}
+h1{font-size:clamp(36px,4.2vw,60px);line-height:1.08;width:54%;margin:.8em 0 .95em 6%;letter-spacing:-.045em;text-shadow:0 1px 6px #06213988}
+article{width:min(89%,720px);margin:2rem auto 5rem;overflow-wrap:anywhere}
+.meta,figcaption,footer{font-size:15px;line-height:1.55;color:#425e70}
+.meta{margin-bottom:1.3rem}
+.meta b{color:#006957}
+p{margin:1.05em 0;text-wrap:pretty}
+article>p:first-of-type{font-size:1.17em;line-height:1.55;letter-spacing:-.015em}
+h2{font-size:clamp(27px,2.8vw,37px);line-height:1.17;letter-spacing:-.036em;color:#0b2942;margin:1.6em 0 .5em;break-after:avoid}
+h2+p{margin-top:0}
+a{color:#006752;text-underline-offset:.19em;text-decoration-thickness:.07em}
+a:hover{text-decoration-thickness:.13em}
+code{font: .91em/1.3 Consolas,monospace;color:#084f52}
+figure{width:min(94vw,1024px);position:relative;left:50%;transform:translateX(-50%);margin:2em 0;break-inside:avoid}
+figure img{display:block;max-width:100%;height:auto;margin:auto}
+figcaption{max-width:min(94%,720px);margin:.75em auto}
+.links{display:flex;align-items:baseline;flex-wrap:wrap;gap:.55em 1.3em;font-size:.88em;font-weight:650}
+footer{max-width:720px;margin:0 auto 4rem;width:89%;display:flex;justify-content:space-between}
+@media(max-width:720px){
+ .top{font-size:14px;padding:15px 5%}
+ .top a{font-size:13px}
+ .mast{flex-direction:column-reverse;align-items:stretch;min-height:auto}
+ h1{width:90%;margin:.45em auto .55em;font-size:clamp(32px,6.6vw,43px)}
+ .mast>img{width:100%;height:auto;position:static}
+ .mast:after{display:none}
+ article{margin-top:1.4em}
+ .meta{font-size:14px}
+ .meta b{display:block}
+ .meta .separator{display:none}
+ figure{width:100vw}
+ figcaption{width:89%}
+}
+@media print{header{background:white;color:#0b2942}.mast>img,.mast:after,.top a,footer{display:none}.mast{min-height:auto}h1{width:100%;margin:1rem 0;font-size:30pt;text-shadow:none}.top{padding:0}body{font-size:11pt}figure,article{width:100%}}
+</style>
+</head>
+<body id="top">
+<header>
+<div class="top"><strong><img width="30" height="30" alt="" src="images/blazium.svg">Blazium Engine</strong><a href="__OTHER__.html">__ALT__ edition</a></div>
+<div class="mast"><img src="images/world.png" alt="The red and white lighthouse on First Light, with a small sailboat offshore"><h1>__TITLE__</h1></div>
+</header>
+<main>
+<article>
+<div class="meta"><b>Blazium Engine Team</b><span class="separator"> · </span><time datetime="2026-12-31">December 31, 2026</time> · __READ__ min read</div>
+__BODY__
+</article>
+</main>
+<footer><a href="#top">Back to top</a><a href="__FILE__.txt">Open article text</a></footer>
+</body>
+</html>

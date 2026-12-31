@@ -1,0 +1,89 @@
+# Making Beacon Run, our playable 2026 year in review
+
+We made eight little islands in Blazium Engine to show what we built in 2026. While writing this devlog, we deliberately broke a perfectly good delivery route on island three. If you’d like to break it too, we’ve included the project, the tests and a way to put everything back.
+
+[Play Beacon Run](https://blazium.app/news/2026-year-in-review#beacon-run) · [Download the project](https://blazium.app/beacon-run/Beacon-Run-source.zip) · [Get the Windows x64 build](https://blazium.app/beacon-run/Beacon-Run-Windows.zip)
+
+## First, a word in defense of the boat
+
+There’s a little boat with a yellow sail just off the coast of Pilot Village. Go to island three, choose **Plan a delivery** and you’ll see “Sail then Dock.” Choose **Change weather** and the water goes dark, the rain comes down and the plan changes to “Walk.”
+
+Meanwhile the little boat is still bobbing around in the rain. Did we forget to tell it?
+
+![Rain falling over Pilot Village with the route display reading Storm and Walk](images/storm.png)
+
+*The boat follows its own animation. The route display tells you what the courier decided.*
+
+Two bits of code run when you change the weather. One makes the storm. We dim the sun, cool the light, change the tint of the sea and switch on 440 rain particles. The other figures out how to deliver a parcel. It has no idea what a raindrop is.
+
+In `logbook.gd`, the courier has three actions to choose from. Walking delivers the parcel in one go. Sailing gets you afloat. Once you’re afloat, docking delivers the parcel. The fun part of writing that last rule is realizing that if you leave out the bit about being afloat, your courier can just dock immediately, wherever they happen to be.
+
+We built a goal-oriented action planner into Blazium on our 4.3 branch this year. Here we give it those three actions, tell it we want the parcel delivered and let it work out which route costs the least.
+
+On a clear day, sailing and docking cost one point apiece. Walking costs five. In a storm we drop the walking cost to one. That’s the whole weather forecast as far as the planner is concerned.
+
+## The shortcut that broke one test
+
+We unpacked a clean copy of the same source ZIP you can download above. In `plan_route` we changed `road.cost=1 if storm else 5` to `road.cost=1` and ran the tests in Blazium 0.9.198.
+
+Nineteen checks passed. One failed.
+
+The test expected “Calm · Sail then Dock” and got “Calm · Walk.” Our courier had discovered a perfectly good shortcut. It was the same shortcut every single day, which rather spoiled the point of putting a weather button in the game.
+
+![Blazium’s Autowork results window with 20 assertions passing in three tests](images/results.png)
+
+*Back to green after we restored the original line. The other two tests cover the logbook and the trip through all eight islands.*
+
+You can do this in the editor. Open `tests/test_voyage.gd` and choose **Run Script** in Autowork. We ran it from the command line, which is also how you can have a build server run these tests while you work on something else.
+
+Here’s a variation we’d love to see someone try. Keep the cost of walking at five and make sailing unavailable in a storm. You should get the same two answers. Now add a third option, a bridge that sometimes closes for repairs. How would you test that one?
+
+## Making eight islands from one scene
+
+Open `Harbor.tscn`. There’s a lighthouse in the middle, ten uneven stepping stones leading to the water and a pier made of fourteen planks. Now open `Starwatch.tscn`. There’s a telescope where the lighthouse was.
+
+![Studio Split displaying the lighthouse and the observatory in the same Blazium editor](images/studio-split.png)
+
+*Harbor and Starwatch in Studio Split. Click either side to work on that scene and keep the other in view.*
+
+Starwatch is an instance of Harbor with one setting changed. The **Port** field on the scene root is 6. Change it to 4 and you get the bridge. Try 5 and you’ll get a cargo crane and stacks of containers.
+
+We wrote a few rules for the scenery around those landmarks. We vary the coastline at 42 points, scatter rocks in the shallows and leave a gap in front of the pier. The shipyard gets extra room on one side. You can get surprisingly far with a handful of rules about where a tree absolutely cannot go.
+
+You’ll find the seed for all of this in `island.gd`. It starts at **20261224**. If you’ve been following Blazium this December, you might recognize the date.
+
+## The trip you miss on autoplay
+
+Autoplay takes nine seconds per stop. That’s enough time to see the mill generate a frankly irresponsible 2.5 × 10³³⁰ units of power. To see how the islands talk to one another, it pays to take a detour.
+
+Try this on a fresh run. Tune the radio at First Light, then choose **Run again**. You’re on channel 17. Skip to Signal Peak and pack a signal. Look for 17 in the JSON. Go back to the lighthouse, tune once more and pack another signal at the tower. You’ll see channel 18 and signal number 2.
+
+Now go to Port Relay and check the cargo. You’ve tuned the radio three times and packed two messages, yet the crane counts just two other beacons. The radio keeps its setting with DotINI, the tower uses JSONFile, and the crane runs a query against an in-memory SQLite database with one row per island. We started work on these smaller tools back in April when we split up the Blazium SDK.
+
+At the observatory we put your list of lit beacons in a prompt and ask “Which beacon is next?” We ran it with a blank logbook and got an estimate of 26 tokens. Six islands into the tour, the estimate was 35.
+
+![Starwatch with two messages using an estimated 35 tokens out of a budget of 96](images/starwatch.png)
+
+*The same question takes more room once we include the places you’ve been.*
+
+In December we integrated llama.cpp for local language models and sherpa-onnx for speech on 4.8. For Beacon Run we stop at preparing the two messages with AI Context. You can explore all eight islands offline without an account, a microphone or a model download.
+
+## Why the first island starts at 20261224
+
+We started this year building on `blazium-dev`, our 4.3 line. The planner, Autowork and the SQLite integration all came from that work. On September 12 and 13 we began bringing our modules to `blazium_4.8`. Studio Split, which we used for the screenshot above, is one of the reasons to open this project in the newer editor.
+
+We called an October build our final 4.3 release. In November we added a PlayStation 2 exporter to 4.3. On December 19 we published a new build of each branch.
+
+Five days later, on **December 24, 2026**, we deforked Blazium Engine. We’d started as a Godot fork in October 2024. Our repository now stands on its own on GitHub, with the commit history intact. Both branches describe Blazium as built on Godot.
+
+That’s the date we put into the island generator. First Light uses it as written. Each subsequent island adds 417 to the seed. By the time you reach Free Harbor, the beach, trees and rocks have all changed, but you’ll recognize the lighthouse.
+
+![The violet lighthouse at Free Harbor after all eight beacons have been lit](images/free-harbor.png)
+
+*Same lighthouse function, different stripes. Welcome home.*
+
+## Take a copy home
+
+For a new project, find **Beacon Run** in Blazium Hub’s 3D templates or [grab the source on GitHub](https://github.com/blazium-games/template_3d_beacon_run). Open `project.blazium` in [Blazium 0.9.198](https://github.com/blazium-games/blazium/releases/tag/v0.9.198) and press **F5**. If you’re maintaining a 4.3 game, [0.6.1001](https://github.com/blazium-games/blazium/releases/tag/v0.6.1001) is the year-end build for that branch.
+
+Thanks for spending a little of your year with us. You can [read the full review and play through all eight stops](https://blazium.app/news/2026-year-in-review). And if you do build that bridge, let us know how the courier gets home when it closes.

@@ -1,0 +1,48 @@
+Blazium Engine 2026 Year in Review
+
+An original instrumental score plays throughout. There is no spoken dialogue.
+
+00:00
+A striped lighthouse stands on a small island surrounded by pines and turquoise water. A yellow sailboat rocks at the dock. Beacon Run tells the story of Blazium Engine in 2026 through eight islands.
+
+00:05
+First Light, January through March. We repaired streaming tools and added ENet servers and remote console access. The radio opens channel 16 using DotINI.
+
+00:14
+Copper Mill, April. A windmill turns as the Blazium SDK splits into smaller modules. The BigNum calculation produces 2.5 times ten to the power of 330, beyond the range of a 64-bit float.
+
+00:23
+Pilot Village, May and June. In clear weather, the courier’s plan is to sail and then dock.
+
+00:28.6
+Rain starts. Walking now costs less, so the planner chooses the road.
+
+00:34
+The Autowork results window in the editor shows three tests, 20 passing assertions and no failures. Both routes are covered.
+
+00:41
+Signal Peak, July and August. A red-and-white radio tower marks work on Remote Control, which lets command-line tools start games and read logs. The game packs radio channel 16 into JSON.
+
+00:50
+The Crossing. A bridge joins two shores. On September 12 and 13 the team brought its modules from blazium-dev to blazium_4.8, now recommended for new projects. The YAML manifest pairs the 4.8 base with 0.9.x releases.
+
+01:00
+In Studio Split, the editor shows the lighthouse next to the observatory. Each scene keeps its own undo history.
+
+01:08
+Port Relay, October and November. A harbor crane stands over stacked containers. Steam Workshop and web portal exports reached both branches. The 4.3 line gained a PlayStation 2 exporter. SQLite counts five other signals.
+
+01:17
+Starwatch, December. AI Context builds a prompt from the lit beacons without running a model. The estimate for two messages is 35 of 96 tokens.
+
+01:26
+Free Harbor. On December 24, 2026, Blazium deforked. The Engine left Godot’s GitHub fork network, keeping its history as an independent repository. All eight beacons glow.
+
+01:36
+December 29. Beacon Run uses Blazium 0.9.198 on the 4.8 line. Existing 4.3 projects can stay on 0.6.1001. Blazium is built on Godot.
+
+01:42
+The camera circles the final lighthouse. Play Beacon Run and download the project at https://blazium.app/news/2026-year-in-review.
+
+01:48
+End.
