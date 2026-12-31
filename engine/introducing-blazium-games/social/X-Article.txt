@@ -1,0 +1,55 @@
+Introducing Blazium Games
+
+You send a friend the link to your first game.
+
+Ten seconds later, you send a second message.
+
+Oh, and hold the jump button down. You can’t get across if you just tap it.
+
+Your friend gets across. Great. What happens when somebody you’ve never met finds your game?
+
+We’re building Blazium Games (blazium.games) to be your first storefront and the infrastructure you can keep using as your game grows.
+
+Start with something people can play
+
+Maybe you’re a team of two working on your next indie release. Maybe an AI assistant just helped you get your first little browser game working.
+
+You can start on the Free plan, put a game on a page of your own and invite people to try it. Share a private build, offer a demo or open a beta. Keep using the engine you know.
+
+Here’s one you can play today. Ice ’N’ Water by druxamb (https://druxamb.blazium.games/ice-n-water) takes freeze tag into the streets and schoolyards of Lagos. Do you run for safety or go back for a frozen teammate?
+
+Back to that jump
+
+Imagine the first bug report says, I thought the ledge was part of the background.
+
+You were about to spend the evening rewriting the jump physics.
+
+Maybe try a brighter ledge first.
+
+You can try that change with a handful of testers. The public version stays available while the beta runs. You can promote a build when it’s ready or roll back if something breaks.
+
+That’s the part of a storefront you rarely get to see as a player. Behind the Play button, someone is figuring out what to change for the next person who clicks it.
+
+A good question for your AI assistant
+
+If you’re using AI to help make your game, try giving a connected assistant (https://docs.blazium.games/docs/connectors) read access to your analytics. Once your game records level starts and finishes, you can ask a question like this.
+
+Did people finish the level more often in the new build? Show me the counts, too.
+
+Here’s an example from our docs (https://docs.blazium.games/docs/analytics/ask-an-agent) with sample data.
+
+That drop is worth a look. But those 15 attempts could include one very persistent person, and none of those numbers will tell you whether they saw the ledge.
+
+You still need to talk to a player.
+
+Then someone asks to play with a friend
+
+That’s a good problem to have.
+
+You can add hosted multiplayer lobbies or a leaderboard. You can track crashes by version, check where store visits came from and send out updates. If you want to earn from your work, you can sell a game or accept donations on a free one. Plans and fees are here (https://blazium.games/pricing).
+
+We’d love to help you get to the point where somebody else shares your game and you don’t have to send that second message.
+
+Put your game on Blazium Games (https://blazium.games/developer) or find something to play (https://blazium.games/browse).
+
+What’s the one thing you still have to explain to everyone who tries your game?

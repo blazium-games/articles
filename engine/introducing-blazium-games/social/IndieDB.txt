@@ -1,0 +1,73 @@
+# Introducing Blazium Games, a first storefront for indie developers
+
+We built Blazium Games so you can put a playable build in front of people early and keep working on it in the same place after release. Here’s what that looks like when a player gets stuck on the very first jump.
+
+## The note you send with the build
+
+Imagine it’s the last night of a jam. The build runs on a second computer. You send the link to a friend, followed ten seconds later by another message.
+
+*Hold jump down at the first gap. A tap won’t get you across.*
+
+If you’ve ever typed some version of that sentence, you know what’s missing from your game. The next player won’t have you in the room.
+
+[Blazium Games](https://blazium.games/) is a first-stage storefront for indie games. You can publish a demo, share a private build or sell a finished release. Behind the page, we host the files and provide tools for playtesting, tracking problems and shipping updates.
+
+![A runner in a pixel landscape faces a gap. A hint above the runner says Hold to jump farther.](../assets/first-jump.png)
+
+*Here’s one fix we could try in our imaginary jam game. Now we need someone who hasn’t seen the level before.*
+
+## A storefront you can start with
+
+Each project starts on Free. You get a creator page and a page for the game, with space for screenshots, a description and a press kit. The engine is up to you. Godot, Unity, Unreal, Phaser and Blazium Engine all have integrations, and you can distribute a finished build without installing a plugin.
+
+For a [compatible web export](https://docs.blazium.games/docs/web-player), you can give people a Play button on the page. You can also offer desktop downloads and keep a demo alongside the full game.
+
+Take a look at the range of games already there. In [Ice ’N’ Water](https://druxamb.blazium.games/ice-n-water), druxamb sends you racing through Lagos in a game of freeze tag. In [Last Shelter](https://nightpoppydev.blazium.games/last-shelter-survive-zombies), nightpoppydev gives you a different problem. How far from the safety of your shelter are you willing to go for supplies?
+
+![Nightpoppydev’s Last Shelter store page shows the Windows download, cover art and game menu.](../assets/last-shelter.jpg)
+
+*Last Shelter is a paid Windows release. Ice ’N’ Water is free to play in a browser.*
+
+## Give the next version to five people first
+
+For the platformer, suppose you already have players on version 1.0. You can keep that release available while a handful of testers try your new jump hint.
+
+You upload the build with [Chauffeur, GitHub Actions or the upload API](https://docs.blazium.games/docs/deploy). A release channel lets you keep the test files separate from the public version. You choose who can test. If the update works, promote it. If a problem slips through, roll back.
+
+![Example release channels for a public stable build, a beta and a private development version.](../assets/release-channels.png)
+
+*The versions in this example can coexist. A beta test can run while the public build stays put.*
+
+Once you’ve connected reporting, crash groups help you spot problems that only appeared in the new build. A player can attach a screenshot once you’ve enabled and integrated the in-game reporter. Sometimes that picture tells you more than a stack trace ever could.
+
+*I thought the ledge was part of the background.*
+
+That would be a pretty good reason to try changing the lighting before rewriting your jump physics.
+
+## If you’re learning with AI
+
+An AI assistant can be useful long after your first working prototype. With your permission, a [connected assistant](https://docs.blazium.games/docs/connectors) can read reports for your game. Give it a small job.
+
+> Compare level starts and finishes for the last two builds. Give me the actual counts. Where should I watch someone play?
+
+You’ll need to record those events in the game first. Here’s what the answer might look like using [test data from our docs](https://docs.blazium.games/docs/analytics/ask-an-agent).
+
+![Sample results show 20 finishes in 25 attempts for one version and 7 in 15 for the next.](../assets/level-completions.png)
+
+*Those are attempts. Several could belong to the same player.*
+
+With only 15 attempts in the second build, we’d treat that drop as a lead. We’d still want to sit beside someone playing the level, resist the urge to give hints and see what happens.
+
+If you use generative AI in your project, the store page lets you explain which parts you used it for.
+
+## What do you want to build next?
+
+If the testers start racing each other, you might add a leaderboard. If they want to play together, you can integrate [multiplayer lobbies](https://docs.blazium.games/docs/multiplayer). Blazium Games can run [game logic](https://docs.blazium.games/docs/scripted-api) for you while you work out whether two players landing on the same platform should knock each other off.
+
+You can keep the game free, accept donations or sell it. [Pricing and fees](https://blazium.games/pricing) explain what changes as you grow.
+
+That’s the idea behind Blazium Games. Start with a storefront when you need a link to share. Keep the infrastructure when people start asking for the next build.
+
+[Explore Blazium Games](https://blazium.games/browse) or [start a project](https://blazium.games/developer).
+
+What’s the one thing you still have to explain to everybody who plays your game for the first time?

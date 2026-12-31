@@ -1,0 +1,49 @@
+1/6
+You send a friend a link to your game. Ten seconds later you text again.
+
+“Hold jump down. You won’t make it across if you just tap it.”
+
+What happens when a stranger plays?
+
+Meet Blazium Games, a first storefront for indie games.
+
+https://blazium.games/
+
+2/6
+You can start on Free with a page of your own. Invite testers, share a demo or release a game. Keep using the engine you know.
+
+Want to play something? Try freeze tag in Lagos in Ice ’N’ Water by druxamb.
+
+https://druxamb.blazium.games/ice-n-water
+
+3/6
+Back to that imaginary jump. A tester says, “I thought the ledge was part of the background.”
+
+You were about to rewrite the jump physics.
+
+This is why we want player reports right next to the builds developers are working on.
+
+4/6
+Try brightening the ledge. Give a few testers the beta while everyone else keeps playing the current release.
+
+If it works, promote that build. If an update breaks something, you can roll back.
+
+That’s part of the infrastructure behind the store.
+
+5/6
+Learning with AI? Once your game records level starts and finishes, a connected assistant can compare builds with your permission.
+
+Ask for counts. In this example, 15 attempts could include one very determined player.
+
+https://docs.blazium.games/docs/analytics/ask-an-agent
+
+6/6
+When the first player asks “Can I bring a friend?” you can build on hosted multiplayer lobbies, too.
+
+What’s the one thing you still have to explain to everyone who plays your game?
+
+Publish yours
+https://blazium.games/developer
+
+Find a game
+https://blazium.games/browse

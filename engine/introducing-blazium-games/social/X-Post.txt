@@ -1,0 +1,5 @@
+Meet Blazium Games, a first storefront for indie developers and people making their first game with AI.
+
+Share a demo, learn from your first players and keep the same infrastructure for updates, crash reports and multiplayer as your game grows.
+
+https://blazium.games/
