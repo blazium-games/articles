@@ -1,73 +1,75 @@
-# Introducing Blazium Games, a first storefront for indie developers
+# Introducing Blazium Games, a store for publishing and updating indie games
 
-We built Blazium Games so you can put a playable build in front of people early and keep working on it in the same place after release. Here’s what that looks like when a player gets stuck on the very first jump.
+Blazium Games is an online store where indie developers can publish games, test new versions with players and release updates. This article explains how to publish a build, test a fix in a beta and use reports to decide what to change next.
 
-## The note you send with the build
+## What you can publish on Blazium Games
 
-Imagine it’s the last night of a jam. The build runs on a second computer. You send the link to a friend, followed ten seconds later by another message.
+On [Blazium Games](https://blazium.games/) you can publish a demo, share a private build with testers or sell a finished game. We host the files, and we provide tools for testing new versions, tracking bugs and crashes, and releasing updates.
 
-*Hold jump down at the first gap. A tap won’t get you across.*
+Each game starts on the Free plan. You get a creator page and a store page with space for screenshots, a description and a press kit.
 
-If you’ve ever typed some version of that sentence, you know what’s missing from your game. The next player won’t have you in the room.
+You can use any engine. We have integrations for Blazium Engine, Godot, Unity, Unreal and Phaser, but you can distribute a finished build without installing a plugin.
 
-[Blazium Games](https://blazium.games/) is a first-stage storefront for indie games. You can publish a demo, share a private build or sell a finished release. Behind the page, we host the files and provide tools for playtesting, tracking problems and shipping updates.
+If you have a [compatible web export](https://docs.blazium.games/docs/web-player), people can play your game in the browser from its store page. You can also offer desktop downloads and keep a demo next to the full game.
 
-![A runner in a pixel landscape faces a gap. A hint above the runner says Hold to jump farther.](../assets/first-jump.png)
+## Two games you can try on Blazium Games
 
-*Here’s one fix we could try in our imaginary jam game. Now we need someone who hasn’t seen the level before.*
+[Ice ’N’ Water](https://druxamb.blazium.games/ice-n-water) by druxamb is a game of freeze tag set in Lagos. It’s free to play in your browser.
 
-## A storefront you can start with
-
-Each project starts on Free. You get a creator page and a page for the game, with space for screenshots, a description and a press kit. The engine is up to you. Godot, Unity, Unreal, Phaser and Blazium Engine all have integrations, and you can distribute a finished build without installing a plugin.
-
-For a [compatible web export](https://docs.blazium.games/docs/web-player), you can give people a Play button on the page. You can also offer desktop downloads and keep a demo alongside the full game.
-
-Take a look at the range of games already there. In [Ice ’N’ Water](https://druxamb.blazium.games/ice-n-water), druxamb sends you racing through Lagos in a game of freeze tag. In [Last Shelter](https://nightpoppydev.blazium.games/last-shelter-survive-zombies), nightpoppydev gives you a different problem. How far from the safety of your shelter are you willing to go for supplies?
+[Last Shelter](https://nightpoppydev.blazium.games/last-shelter-survive-zombies) by nightpoppydev is a zombie survival game in which you leave your shelter to look for supplies. It’s a paid download for Windows.
 
 ![Nightpoppydev’s Last Shelter store page shows the Windows download, cover art and game menu.](../assets/last-shelter.jpg)
 
-*Last Shelter is a paid Windows release. Ice ’N’ Water is free to play in a browser.*
+*The Last Shelter store page. Game by nightpoppydev.*
 
-## Give the next version to five people first
+## Example: finding out why players miss a jump
 
-For the platformer, suppose you already have players on version 1.0. You can keep that release available while a handful of testers try your new jump hint.
+Say you’ve made a platformer for a game jam. Players keep missing the first jump because they need to hold the button, and nothing in the game tells them that. You’ve been explaining it to your friends in a message, but new players won’t get that message.
 
-You upload the build with [Chauffeur, GitHub Actions or the upload API](https://docs.blazium.games/docs/deploy). A release channel lets you keep the test files separate from the public version. You choose who can test. If the update works, promote it. If a problem slips through, roll back.
+Then a player sends a bug report that says, *I thought the ledge was part of the background.* You learn that the ledge is also hard to see, so you can try changing the lighting before you rewrite the jump physics.
+
+Players can send reports like this, with a screenshot, once you’ve added the in-game bug reporter. Crash reporting is a separate feature. When it’s connected, it helps you find crashes that only happen in a new build.
+
+![A runner in a pixel landscape faces a gap. A hint above the runner says Hold to jump farther.](../assets/first-jump.png)
+
+*An illustration of one possible fix: a hint next to the jump. The next step is to test it with someone who hasn’t seen the level.*
+
+## How to test the fix in a beta
+
+Suppose version 1.0 of the platformer is already public. You can keep it available while a few testers try the version with the new hint.
+
+Upload the new build with [Chauffeur, GitHub Actions or the upload API](https://docs.blazium.games/docs/deploy). Chauffeur is our command-line tool. Then use release channels to keep the test version separate from the public one. If the fix works, move the beta build to the public release. If an update causes problems, you can go back to the previous build.
 
 ![Example release channels for a public stable build, a beta and a private development version.](../assets/release-channels.png)
 
-*The versions in this example can coexist. A beta test can run while the public build stays put.*
+*In this example, the public, beta and development versions are all available at the same time.*
 
-Once you’ve connected reporting, crash groups help you spot problems that only appeared in the new build. A player can attach a screenshot once you’ve enabled and integrated the in-game reporter. Sometimes that picture tells you more than a stack trace ever could.
+## How to compare two builds with an AI assistant
 
-*I thought the ledge was part of the background.*
-
-That would be a pretty good reason to try changing the lighting before rewriting your jump physics.
-
-## If you’re learning with AI
-
-An AI assistant can be useful long after your first working prototype. With your permission, a [connected assistant](https://docs.blazium.games/docs/connectors) can read reports for your game. Give it a small job.
+If you give a [connected AI assistant](https://docs.blazium.games/docs/connectors) permission, it can read your game’s analytics and answer questions about them. Your game needs to record level starts and finishes first. Then you can ask something like this:
 
 > Compare level starts and finishes for the last two builds. Give me the actual counts. Where should I watch someone play?
 
-You’ll need to record those events in the game first. Here’s what the answer might look like using [test data from our docs](https://docs.blazium.games/docs/analytics/ask-an-agent).
+Here’s an example result using [test data from our docs](https://docs.blazium.games/docs/analytics/ask-an-agent).
 
 ![Sample results show 20 finishes in 25 attempts for one version and 7 in 15 for the next.](../assets/level-completions.png)
 
-*Those are attempts. Several could belong to the same player.*
+*These are attempts, so several may come from the same player.*
 
-With only 15 attempts in the second build, we’d treat that drop as a lead. We’d still want to sit beside someone playing the level, resist the urge to give hints and see what happens.
+Players finished the level less often in the second build, but 15 attempts is too few to be sure the level got harder. Watch someone play it without giving them hints, and you may see where they get stuck.
 
-If you use generative AI in your project, the store page lets you explain which parts you used it for.
+## How to tell players where you used generative AI
 
-## What do you want to build next?
+If you use generative AI in your project, you can list on the store page which parts you used it for and explain how.
 
-If the testers start racing each other, you might add a leaderboard. If they want to play together, you can integrate [multiplayer lobbies](https://docs.blazium.games/docs/multiplayer). Blazium Games can run [game logic](https://docs.blazium.games/docs/scripted-api) for you while you work out whether two players landing on the same platform should knock each other off.
+## Add multiplayer, leaderboards or a price later
 
-You can keep the game free, accept donations or sell it. [Pricing and fees](https://blazium.games/pricing) explain what changes as you grow.
+If players want to play together, you can add [multiplayer lobbies](https://docs.blazium.games/docs/multiplayer). If they want to compare times, you can add a leaderboard. You can also run [game logic](https://docs.blazium.games/docs/scripted-api) on our servers.
 
-That’s the idea behind Blazium Games. Start with a storefront when you need a link to share. Keep the infrastructure when people start asking for the next build.
+You can keep your game free, accept donations or sell it. The [pricing page](https://blazium.games/pricing) lists the plans and fees.
 
-[Explore Blazium Games](https://blazium.games/browse) or [start a project](https://blazium.games/developer).
+## Publish a game or find one to play
 
-What’s the one thing you still have to explain to everybody who plays your game for the first time?
+[Start a project](https://blazium.games/developer) if you have a game to publish, or [browse the games](https://blazium.games/browse) if you want something to play.
+
+What do you still have to explain to everyone who plays your game for the first time?

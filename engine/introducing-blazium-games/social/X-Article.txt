@@ -1,55 +1,41 @@
 Introducing Blazium Games
 
-You send a friend the link to your first game.
+Blazium Games (https://blazium.games) is an online store where indie developers can publish games, test new versions with players and release updates. It’s for small teams working on their next release, and for people making their first game with help from an AI assistant.
 
-Ten seconds later, you send a second message.
+What you can publish on Blazium Games
 
-Oh, and hold the jump button down. You can’t get across if you just tap it.
+You can start on the Free plan with a store page for your game. Share a private build with testers, offer a demo, open a beta or release the full game. You can keep using the engine you already know.
 
-Your friend gets across. Great. What happens when somebody you’ve never met finds your game?
+A game you can play in your browser today
 
-We’re building Blazium Games (blazium.games) to be your first storefront and the infrastructure you can keep using as your game grows.
+Ice ’N’ Water by druxamb (https://druxamb.blazium.games/ice-n-water) is a game of freeze tag set in the streets and schoolyards of Lagos. You run for safety, and you can go back to free teammates who get caught. It’s free to play.
 
-Start with something people can play
+How to test a fix before everyone gets it
 
-Maybe you’re a team of two working on your next indie release. Maybe an AI assistant just helped you get your first little browser game working.
+Here’s an example with a made-up platformer. Players keep missing the first jump, and you’re about to rewrite the jump physics. Then a bug report says, “I thought the ledge was part of the background.”
 
-You can start on the Free plan, put a game on a page of your own and invite people to try it. Share a private build, offer a demo or open a beta. Keep using the engine you know.
+The ledge is hard to see, so you try making it brighter and adding a hint.
 
-Here’s one you can play today. Ice ’N’ Water by druxamb (https://druxamb.blazium.games/ice-n-water) takes freeze tag into the streets and schoolyards of Lagos. Do you run for safety or go back for a frozen teammate?
+You can give that version to a few testers as a beta while the public version stays available. If the fix works, move the beta build to the public release. If an update breaks something, you can go back to the previous build.
 
-Back to that jump
+How to ask an AI assistant about your analytics
 
-Imagine the first bug report says, I thought the ledge was part of the background.
-
-You were about to spend the evening rewriting the jump physics.
-
-Maybe try a brighter ledge first.
-
-You can try that change with a handful of testers. The public version stays available while the beta runs. You can promote a build when it’s ready or roll back if something breaks.
-
-That’s the part of a storefront you rarely get to see as a player. Behind the Play button, someone is figuring out what to change for the next person who clicks it.
-
-A good question for your AI assistant
-
-If you’re using AI to help make your game, try giving a connected assistant (https://docs.blazium.games/docs/connectors) read access to your analytics. Once your game records level starts and finishes, you can ask a question like this.
+If your game records level starts and finishes, you can give a connected AI assistant (https://docs.blazium.games/docs/connectors) permission to read your analytics. Then you can ask a question like this.
 
 Did people finish the level more often in the new build? Show me the counts, too.
 
 Here’s an example from our docs (https://docs.blazium.games/docs/analytics/ask-an-agent) with sample data.
 
-That drop is worth a look. But those 15 attempts could include one very persistent person, and none of those numbers will tell you whether they saw the ledge.
+Players finished the level in 20 of 25 attempts in the first build and 7 of 15 in the second. The new build may be harder, but 15 attempts is a small number, and one person could have made several of them. The counts also don’t explain why players failed. To find that out, talk to players or watch them play.
 
-You still need to talk to a player.
+What you can add as your game grows
 
-Then someone asks to play with a friend
+You can add multiplayer lobbies or a leaderboard, see which versions are crashing, check where your store page visits come from and post updates for players.
 
-That’s a good problem to have.
+You can also sell your game or accept donations on a free one. Plans and fees are listed here (https://blazium.games/pricing).
 
-You can add hosted multiplayer lobbies or a leaderboard. You can track crashes by version, check where store visits came from and send out updates. If you want to earn from your work, you can sell a game or accept donations on a free one. Plans and fees are here (https://blazium.games/pricing).
+Publish a game or find one to play
 
-We’d love to help you get to the point where somebody else shares your game and you don’t have to send that second message.
+Publish your game on Blazium Games (https://blazium.games/developer) or browse the games (https://blazium.games/browse).
 
-Put your game on Blazium Games (https://blazium.games/developer) or find something to play (https://blazium.games/browse).
-
-What’s the one thing you still have to explain to everyone who tries your game?
+What do you still have to explain to everyone who tries your game?
