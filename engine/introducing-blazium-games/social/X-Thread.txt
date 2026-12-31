@@ -1,0 +1,41 @@
+1/6
+Meet Blazium Games, an online store where indie developers can publish games, test new versions with players and release updates.
+
+Here’s how it works.
+
+https://blazium.games/
+
+2/6
+You start on the Free plan with a page for your game. Share it with testers, offer a demo or release the full game. Use the engine you already know.
+
+Here’s one to try: Ice ’N’ Water by druxamb, a game of freeze tag set in Lagos.
+
+https://druxamb.blazium.games/ice-n-water
+
+3/6
+Say players keep missing the first jump in your platformer. You’re about to rewrite the physics when one reports, “I thought the ledge was part of the background.”
+
+The ledge is hard to see. So you try making it brighter and adding a hint first.
+
+4/6
+Next, test the fix. Give a few testers the beta while everyone else keeps playing the current version.
+
+If it works, move the beta build to the public release. If an update breaks something, you can go back to the previous build.
+
+5/6
+If your game records level starts and finishes, you can let an AI assistant read that data and compare two builds.
+
+Ask for the counts too. This example has only 15 attempts in the new build, too few to be sure.
+
+https://docs.blazium.games/docs/analytics/ask-an-agent
+
+6/6
+You can also add multiplayer lobbies when players want to bring a friend.
+
+Publish your game:
+https://blazium.games/developer
+
+Find a game to play:
+https://blazium.games/browse
+
+What do you still have to explain to everyone who plays your game?

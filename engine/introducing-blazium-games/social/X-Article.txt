@@ -1,0 +1,41 @@
+Introducing Blazium Games
+
+Blazium Games (https://blazium.games) is an online store where indie developers can publish games, test new versions with players and release updates. It’s for small teams working on their next release, and for people making their first game with help from an AI assistant.
+
+What you can publish on Blazium Games
+
+You can start on the Free plan with a store page for your game. Share a private build with testers, offer a demo, open a beta or release the full game. You can keep using the engine you already know.
+
+A game you can play in your browser today
+
+Ice ’N’ Water by druxamb (https://druxamb.blazium.games/ice-n-water) is a game of freeze tag set in the streets and schoolyards of Lagos. You run for safety, and you can go back to free teammates who get caught. It’s free to play.
+
+How to test a fix before everyone gets it
+
+Here’s an example with a made-up platformer. Players keep missing the first jump, and you’re about to rewrite the jump physics. Then a bug report says, “I thought the ledge was part of the background.”
+
+The ledge is hard to see, so you try making it brighter and adding a hint.
+
+You can give that version to a few testers as a beta while the public version stays available. If the fix works, move the beta build to the public release. If an update breaks something, you can go back to the previous build.
+
+How to ask an AI assistant about your analytics
+
+If your game records level starts and finishes, you can give a connected AI assistant (https://docs.blazium.games/docs/connectors) permission to read your analytics. Then you can ask a question like this.
+
+Did people finish the level more often in the new build? Show me the counts, too.
+
+Here’s an example from our docs (https://docs.blazium.games/docs/analytics/ask-an-agent) with sample data.
+
+Players finished the level in 20 of 25 attempts in the first build and 7 of 15 in the second. The new build may be harder, but 15 attempts is a small number, and one person could have made several of them. The counts also don’t explain why players failed. To find that out, talk to players or watch them play.
+
+What you can add as your game grows
+
+You can add multiplayer lobbies or a leaderboard, see which versions are crashing, check where your store page visits come from and post updates for players.
+
+You can also sell your game or accept donations on a free one. Plans and fees are listed here (https://blazium.games/pricing).
+
+Publish a game or find one to play
+
+Publish your game on Blazium Games (https://blazium.games/developer) or browse the games (https://blazium.games/browse).
+
+What do you still have to explain to everyone who tries your game?
